@@ -1,1 +1,688 @@
-lado
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags (Updated) -->
+    <title>Georgian Caregivers | Live-In & In-Home Elder Care in New Jersey</title>
+    <meta name="description" content="Trusted Georgian caregivers providing compassionate in-home and live-in elder care in Toms River, Bridgewater, and surrounding NJ areas. Licensed, insured, and experienced. Call now for a free consultation.">
+    <meta name="keywords" content="in-home care NJ, elder care Toms River, live-in caregiver New Jersey, Georgian caregivers, long term care insurance home care, 24-hour care Bridgewater, dementia care, post-hospital care, companion care NJ, private caregiver in NJ, 24-hour home care New Jersey">
+    <meta name="author" content="Georgian Caregivers">
+
+    <!-- Social Media Meta Tags (Open Graph) -->
+    <meta property="og:title" content="Georgian Caregivers | Compassionate In-Home Care in NJ">
+    <meta property="og:description" content="Discover the difference dedicated care makes. We provide expert in-home support and help you navigate your long-term care insurance benefits.">
+    <meta property="og:image" content="https://placehold.co/1200x630/d1e3f3/333333?text=Georgian+Caregivers">
+    <meta property="og:url" content="https://www.georgiancaregivers.com">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(240, 246, 252, 0.95), rgba(240, 246, 252, 0.8)), url('https://images.unsplash.com/photo-1584515933487-779824d29219?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        .sticky-call-button {
+            display: none; /* Hidden by default */
+        }
+        @media (max-width: 768px) {
+            .sticky-call-button {
+                display: flex;
+            }
+        }
+        .service-card {
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .service-card-content {
+            flex-grow: 1;
+        }
+        .modal {
+            transition: opacity 0.3s ease;
+        }
+    </style>
+
+    <!-- JSON-LD Schema for SEO (Updated) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Georgian Caregivers",
+      "description": "A premier provider of in-home and live-in care services in New Jersey, specializing in matching clients with compassionate Georgian caregivers and assisting with long-term care insurance.",
+      "image": "https://placehold.co/1200x630/d1e3f3/333333?text=Georgian+Caregivers",
+      "url": "https://www.georgiancaregivers.com",
+      "telephone": "+19082082206",
+      "priceRange": "$$",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "123 Main Street",
+          "addressLocality": "Toms River",
+          "addressRegion": "NJ",
+          "postalCode": "08753",
+          "addressCountry": "US"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "456 Oak Avenue",
+          "addressLocality": "Bridgewater",
+          "addressRegion": "NJ",
+          "postalCode": "08807",
+          "addressCountry": "US"
+        }
+      ],
+      "areaServed": [
+        { "@type": "Place", "name": "Toms River, NJ" },
+        { "@type": "Place", "name": "Bridgewater, NJ" },
+        { "@type": "Place", "name": "Ocean County, NJ" },
+        { "@type": "Place", "name": "Somerset County, NJ" },
+        { "@type": "Place", "name": "Freehold, NJ" }
+      ],
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59",
+      "sameAs": [
+        "https://www.facebook.com/georgiancaregivers",
+        "https://www.instagram.com/georgiancaregivers",
+        "https://www.linkedin.com/company/georgiancaregivers",
+        "https://www.care.com/visitor/browseSitterProfile.do?sitterId=67440722",
+        "https://www.care.com/visitor/browseSitterProfile.do?sitterId=52747702"
+      ]
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-30 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-900">
+                Georgian<span class="text-blue-600">Caregivers</span>
+            </a>
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="#services" class="text-slate-600 hover:text-blue-600">Our Services</a>
+                <a href="#why-us" class="text-slate-600 hover:text-blue-600">Why Us</a>
+                <a href="#insurance" class="text-slate-600 hover:text-blue-600">Insurance Help</a>
+                <a href="#faq" class="text-slate-600 hover:text-blue-600">FAQ</a>
+                <a href="#contact" class="text-slate-600 hover:text-blue-600">Contact</a>
+            </div>
+            <a href="tel:+19082082206" class="hidden lg:inline-block bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg shadow-md hover:bg-blue-700 cta-button">
+                (908) 208-2206
+            </a>
+            <button id="mobile-menu-button" class="lg:hidden text-slate-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pt-2 pb-4 space-y-2 bg-white">
+            <a href="#services" class="block text-slate-600 hover:text-blue-600 py-1">Our Services</a>
+            <a href="#why-us" class="block text-slate-600 hover:text-blue-600 py-1">Why Us</a>
+            <a href="#insurance" class="block text-slate-600 hover:text-blue-600 py-1">Insurance Help</a>
+            <a href="#faq" class="block text-slate-600 hover:text-blue-600 py-1">FAQ</a>
+            <a href="#contact" class="block text-slate-600 hover:text-blue-600 py-1">Contact</a>
+            <a href="tel:+19082082206" class="block mt-2 bg-blue-600 text-white text-center font-semibold px-5 py-2 rounded-lg shadow-md hover:bg-blue-700 cta-button">
+                Call (908) 208-2206
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center md:text-left">
+                <div class="max-w-3xl">
+                    <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight">
+                        Compassionate In-Home Care with a Personal Touch.
+                    </h1>
+                    <p class="mt-6 text-lg text-slate-700 max-w-2xl">
+                        Providing dedicated <span class="font-semibold">Georgian caregivers</span> for families in Toms River, Bridgewater, and across New Jersey. We help you live safely and comfortably at home.
+                    </p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#contact" class="bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-lg shadow-xl hover:bg-blue-700 cta-button">
+                            Get a Free Consultation
+                        </a>
+                        <a href="#insurance" class="bg-white text-blue-600 font-bold text-lg px-8 py-4 rounded-lg shadow-xl hover:bg-slate-100 cta-button border border-slate-200">
+                            Learn About Insurance
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Badges Section -->
+        <section id="trust-badges" class="bg-white py-12">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-2">
+                            <i class="fa-solid fa-shield-halved text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800">Licensed & Insured</h3>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-2">
+                            <i class="fa-solid fa-star text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800">10+ Years Experience</h3>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-2">
+                            <i class="fa-solid fa-user-check text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800">Background-Checked</h3>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-2">
+                            <i class="fa-solid fa-hand-holding-heart text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-slate-800">Personalized Matching</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Our Comprehensive Care Services</h2>
+                    <p class="mt-4 text-slate-600 max-w-2xl mx-auto">Tailored support to meet your unique needs. Click on any service to learn more.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-live-in">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-house-user text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">Live-In & 24-Hour Care</h3>
+                            <p class="text-slate-500 text-sm">Constant, around-the-clock support for ultimate peace of mind and safety at home.</p>
+                        </div>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-personal-care">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-heart-pulse text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">Companion & Personal Care</h3>
+                            <p class="text-slate-500 text-sm">Friendly companionship and hands-on help with daily activities, tailored to your schedule.</p>
+                        </div>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-dementia">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-brain text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">Dementia & Alzheimer's Care</h3>
+                            <p class="text-slate-500 text-sm">Specialized, patient support from caregivers trained in memory care and safety.</p>
+                        </div>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-post-hospital">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-hospital-user text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">Post-Hospital & Rehab Care</h3>
+                            <p class="text-slate-500 text-sm">Crucial support for a safe and speedy recovery at home, helping to prevent readmission.</p>
+                        </div>
+                    </div>
+                    <!-- Service Card 5 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-hospice">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-dove text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">End-of-Life / Hospice Support</h3>
+                            <p class="text-slate-500 text-sm">Compassionate comfort care for clients and their families, preserving dignity and peace.</p>
+                        </div>
+                    </div>
+                    <!-- Service Card 6 -->
+                    <div class="service-card bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow" data-modal-target="modal-ltc">
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-blue-100 text-blue-600 mb-4 mx-auto">
+                            <i class="fa-solid fa-file-invoice-dollar text-2xl"></i>
+                        </div>
+                        <div class="service-card-content text-center">
+                            <h3 class="text-xl font-bold mb-2">LTC Insurance Assistance</h3>
+                            <p class="text-slate-500 text-sm">Expert help to understand your policy, file claims, and get your care covered.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us / The Georgian Difference -->
+        <section id="why-us" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">The Georgian Caregivers Difference</h2>
+                        <p class="mt-4 text-slate-600">We aren't a typical agency. We are a community built on a foundation of respect, dedication, and a cultural tradition of honoring our elders. We personally match you with a <span class="font-semibold">private caregiver in NJ</span> who not only has the right skills, but also the right personality for your family.</p>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Personalized Matching</h3>
+                                    <p class="text-slate-600">We take the time to understand your needs and find the perfect caregiver for your situation.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Dedicated & Compassionate</h3>
+                                    <p class="text-slate-600">Our caregivers are known for their strong work ethic, warmth, and genuine passion for helping others.</p>
+                                </div>
+                            </li>
+                             <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-green-500 mr-3 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-lg">Local & Trusted</h3>
+                                    <p class="text-slate-600">Proudly serving our neighbors in Toms River, Bridgewater, and communities throughout New Jersey.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <img src="https://images.unsplash.com/photo-1576765608866-5b518682c37a?q=80&w=1974&auto=format&fit=crop" alt="A Georgian caregiver sharing a happy moment with a senior client in her New Jersey home." class="rounded-xl shadow-2xl w-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Long Term Care Insurance Section -->
+        <section id="insurance" class="py-20 bg-blue-50">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04421cd6a8?q=80&w=1974&auto=format&fit=crop" alt="A person reviewing long-term care insurance documents to pay for home care in NJ." class="rounded-xl shadow-2xl w-full">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Use Your Long-Term Care Insurance to Pay for Care</h2>
+                        <p class="mt-4 text-slate-600">Do you have a Long-Term Care (LTC) insurance policy? Many of our clients are surprised to learn they can use their benefits to pay for our private, in-home care services. The process can be confusing, but we're here to help.</p>
+                        <div class="mt-6">
+                            <h3 class="font-bold text-lg mb-2">We Offer a FREE Insurance Benefits Consultation:</h3>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600">
+                                <li>We help you understand the details of your policy.</li>
+                                <li>We assist with the paperwork and qualification process.</li>
+                                <li>We handle the billing directly with your insurance provider.</li>
+                                <li>You get the high-quality care you deserve, often with no out-of-pocket costs.</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="mt-8 inline-block bg-green-600 text-white font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-green-700 cta-button">
+                            Check Your Eligibility Today
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">What Our Families Say</h2>
+                    <p class="mt-4 text-slate-600 max-w-2xl mx-auto">We are honored to have earned the trust of so many families in New Jersey.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Care.com Profile Card 1 -->
+                    <div class="bg-slate-50 p-8 rounded-xl shadow-sm flex flex-col text-center items-center justify-center h-full">
+                        <img src="https://placehold.co/200x60/000000/FFFFFF?text=Care.com+Logo" alt="Care.com Logo" class="w-32 mb-4" onerror="this.onerror=null;this.src='https://s.care.com/img/care-logo-header-@2x.png';">
+                        <h3 class="text-xl font-bold mb-2">Vsevalodi's Top-Rated Profile</h3>
+                        <p class="text-slate-600 italic flex-grow mb-4">"We are proud to be a trusted and highly-rated provider on Care.com. See our profile and reviews from more happy families."</p>
+                        <a href="https://www.care.com/visitor/browseSitterProfile.do?sitterId=67440722" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white font-semibold px-6 py-2 rounded-lg shadow-md hover:bg-blue-700 cta-button">
+                            View Vsevalodi's Profile
+                        </a>
+                    </div>
+                    <!-- Care.com Profile Card 2 -->
+                    <div class="bg-slate-50 p-8 rounded-xl shadow-sm flex flex-col text-center items-center justify-center h-full">
+                        <img src="https://placehold.co/200x60/000000/FFFFFF?text=Care.com+Logo" alt="Care.com Logo" class="w-32 mb-4" onerror="this.onerror=null;this.src='https://s.care.com/img/care-logo-header-@2x.png';">
+                        <h3 class="text-xl font-bold mb-2">Marina's Trusted Profile</h3>
+                        <p class="text-slate-600 italic flex-grow mb-4">"Our commitment to quality and safety is reflected in our excellent standing on leading care platforms. Explore another one of our profiles."</p>
+                        <a href="https://www.care.com/visitor/browseSitterProfile.do?sitterId=52747702" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white font-semibold px-6 py-2 rounded-lg shadow-md hover:bg-blue-700 cta-button">
+                            View Marina's Profile
+                        </a>
+                    </div>
+                    <!-- Testimonial 1 -->
+                    <div class="bg-slate-50 p-8 rounded-xl shadow-sm flex flex-col h-full">
+                        <p class="text-slate-600 italic flex-grow">"Georgian Caregivers was a godsend. After my father's surgery, we needed help fast. They not only found the perfect live-in caregiver, but they also helped us figure out our long-term care insurance. I can't recommend them enough."</p>
+                        <div class="mt-4 font-bold text-slate-800">- Sarah L., Toms River</div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-slate-50 p-8 rounded-xl shadow-sm flex flex-col h-full">
+                        <p class="text-slate-600 italic flex-grow">"The compassion and dedication of our caregiver, Nana, has been incredible. She treats my mother like her own family. It's given us such peace of mind knowing Mom is in such good hands. Thank you for everything."</p>
+                        <div class="mt-4 font-bold text-slate-800">- Michael B., Bridgewater</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Frequently Asked Questions</h2>
+                </div>
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-lg text-slate-800">How do I start home care?</h3>
+                        <p class="mt-2 text-slate-600">Simply call us or fill out our contact form. We’ll arrange a free consultation to understand your needs and match you with the right caregiver.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-lg text-slate-800">Do you accept long-term care insurance?</h3>
+                        <p class="mt-2 text-slate-600">Yes, we work with most long-term care insurance providers and can help you handle the paperwork for a smooth process.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-lg text-slate-800">How quickly can care start?</h3>
+                        <p class="mt-2 text-slate-600">In most cases, we can start care within 24–48 hours after your initial consultation.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-lg text-slate-800">Which areas in New Jersey do you serve?</h3>
+                        <p class="mt-2 text-slate-600">We serve Toms River, Bridgewater, Freehold, and many other New Jersey communities. Call to confirm availability in your area.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Structured data for FAQ -->
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I start home care?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simply call us or fill out our contact form. We’ll arrange a free consultation to understand your needs and match you with the right caregiver."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you accept long-term care insurance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we work with most long-term care insurance providers and can help you handle the paperwork for a smooth process."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly can care start?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In most cases, we can start care within 24–48 hours after your initial consultation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which areas in New Jersey do you serve?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We serve Toms River, Bridgewater, Freehold, and many other New Jersey communities. Call to confirm availability in your area."
+              }
+            }
+          ]
+        }
+        </script>
+
+        <!-- Contact / CTA Section -->
+        <section id="contact" class="py-20 bg-blue-600">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Ready to Find the Perfect Caregiver?</h2>
+                <p class="mt-4 text-blue-100 max-w-2xl mx-auto">Let's talk about your needs. Our consultations are always free and there's no obligation. We're here to provide answers and support for your family.</p>
+                <div class="mt-8">
+                     <a href="tel:+19082082206" class="bg-white text-blue-600 font-bold text-lg px-10 py-4 rounded-lg shadow-2xl hover:bg-slate-100 cta-button">
+                        Call Us Now: (908) 208-2206
+                    </a>
+                    <p class="text-blue-200 mt-4">Or fill out a contact form and we'll be in touch shortly.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">Georgian<span class="text-blue-400">Caregivers</span></h3>
+                    <p class="text-slate-400">Your trusted partner for compassionate in-home care in New Jersey.</p>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="https://www.facebook.com/georgiancaregivers" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">
+                            <i class="fab fa-facebook-f text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/georgiancaregivers" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="hover:text-blue-400">Services</a></li>
+                        <li><a href="#why-us" class="hover:text-blue-400">Why Choose Us</a></li>
+                        <li><a href="#insurance" class="hover:text-blue-400">Insurance Help</a></li>
+                        <li><a href="#contact" class="hover:text-blue-400">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Service Areas</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>Toms River, NJ</li>
+                        <li>Bridgewater, NJ</li>
+                        <li>Ocean County</li>
+                        <li>Somerset County</li>
+                        <li>And surrounding areas</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>Phone: <a href="tel:+19082082206" class="hover:text-blue-400">(908) 208-2206</a></li>
+                        <li>Email: <a href="mailto:contact@georgiancaregivers.com" class="hover:text-blue-400">contact@georgiancaregivers.com</a></li>
+                        <li>Locations in Toms River & Bridgewater</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-slate-700 pt-8 text-center text-slate-500 text-sm">
+                <p>&copy; 2024 Georgian Caregivers. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals & Overlay -->
+    <div id="modal-overlay" class="fixed inset-0 bg-black/60 z-40 hidden"></div>
+
+    <!-- Modal for Live-In Care -->
+    <div id="modal-live-in" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">Live-In & 24-Hour Care</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>Our most comprehensive level of support, designed for individuals who require constant supervision and assistance. We offer two distinct models to ensure your loved one is safe and comfortable around the clock.</p>
+            <h4 class="font-semibold text-slate-800">Live-In Care:</h4>
+            <p>A single, dedicated caregiver lives in the home, providing consistent companionship and support. This model fosters a deep, trusting relationship. The caregiver is provided with an 8-hour break and a private space to sleep.</p>
+            <h4 class="font-semibold text-slate-800">24-Hour Shift Care:</h4>
+            <p>For clients with more intensive needs, we schedule multiple caregivers in 8 or 12-hour shifts. This ensures a caregiver is always awake, alert, and available to provide immediate assistance at any hour, day or night.</p>
+            <h4 class="font-semibold text-slate-800">Services Typically Include:</h4>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Full assistance with all personal care (bathing, dressing, etc.).</li>
+                <li>Complete meal planning and preparation.</li>
+                <li>Medication management and reminders.</li>
+                <li>Safety supervision to prevent falls and accidents.</li>
+                <li>Light housekeeping, laundry, and maintaining a tidy home.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Modal for Personal Care -->
+    <div id="modal-personal-care" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">Companion & Personal Care</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>This flexible service is the cornerstone of aging in place, providing the perfect balance of support and independence. It's designed to assist with daily tasks that may have become difficult, while also providing crucial social interaction.</p>
+            <h4 class="font-semibold text-slate-800">Personal Care (Assistance with ADLs):</h4>
+            <p>We provide respectful, hands-on help with Activities of Daily Living to ensure health and hygiene, including bathing, dressing, grooming, toileting, and mobility support to move safely around the home.</p>
+            <h4 class="font-semibold text-slate-800">Companionship & Homemaking (Assistance with IADLs):</h4>
+            <p>Beyond basic needs, we help maintain a happy and healthy lifestyle. This includes meal preparation, light housekeeping, laundry, grocery shopping, transportation to appointments, and medication reminders. Most importantly, we offer genuine companionship to combat loneliness and keep spirits high.</p>
+        </div>
+    </div>
+    
+    <!-- Modal for Dementia Care -->
+    <div id="modal-dementia" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">Dementia & Alzheimer's Care</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>Caring for a loved one with dementia requires a special set of skills, patience, and compassion. Our caregivers are trained to navigate the complexities of memory loss and provide specialized support that prioritizes safety, dignity, and quality of life.</p>
+            <h4 class="font-semibold text-slate-800">Our Approach Includes:</h4>
+             <ul class="list-disc list-inside space-y-2">
+                <li><strong>Creating a Safe Environment:</strong> Modifying the home to reduce risks and prevent wandering.</li>
+                <li><strong>Managing Behaviors:</strong> Using proven techniques like validation and redirection to compassionately manage anxiety, agitation, and confusion.</li>
+                <li><strong>Establishing Routines:</strong> Providing a structured, predictable daily schedule to decrease stress and increase security.</li>
+                <li><strong>Cognitive Engagement:</strong> Participating in activities that stimulate the mind and memory, such as puzzles, music, and reminiscing.</li>
+                <li><strong>Family Respite:</strong> Giving family caregivers a much-needed break, knowing their loved one is in capable and caring hands.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Modal for Post-Hospital Care -->
+    <div id="modal-post-hospital" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">Post-Hospital & Rehab Care</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>The first few weeks after a hospital stay are critical for recovery. Our transitional care is specifically designed to bridge the gap between hospital and home, reducing the risk of complications and preventing costly readmissions.</p>
+            <h4 class="font-semibold text-slate-800">We Provide Support By:</h4>
+            <ul class="list-disc list-inside space-y-2">
+                <li><strong>Following Discharge Orders:</strong> Ensuring the doctor's care plan is followed precisely.</li>
+                <li><strong>Medication Management:</strong> Assisting with complex medication schedules to prevent errors.</li>
+                <li><strong>Transportation:</strong> Providing safe transport to and from crucial follow-up appointments with doctors and therapists.</li>
+                <li><strong>Mobility Assistance:</strong> Helping with prescribed exercises and safe movement around the home to regain strength.</li>
+                <li><strong>Observation & Reporting:</strong> Monitoring for warning signs (like wound infection or side effects) and reporting them to the family or medical team promptly.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Modal for Hospice Support -->
+    <div id="modal-hospice" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">End-of-Life / Hospice Support</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>During the sensitive end-of-life journey, our goal is to provide compassionate support that honors the client's wishes and brings peace to the family. We work as an integral part of the hospice team to ensure comfort and preserve dignity.</p>
+            <p>Our caregivers do not provide medical hospice care, but we offer crucial non-medical support that complements the services of hospice nurses.</p>
+            <h4 class="font-semibold text-slate-800">Our Role in Comfort Care:</h4>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Providing gentle personal care to ensure comfort and cleanliness.</li>
+                <li>Creating a peaceful and serene environment in the home.</li>
+                <li>Offering a comforting presence and companionship for the client.</li>
+                <li>Providing respite for family members, allowing them to rest and spend quality time with their loved one without the stress of being the sole caregiver.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Modal for LTC Insurance -->
+    <div id="modal-ltc" class="modal hidden fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11/12 max-w-2xl bg-white p-8 rounded-lg shadow-2xl z-50 overflow-y-auto max-h-[90vh]">
+        <button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 z-10">
+            <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <h3 class="text-2xl font-bold mb-4">LTC Insurance Assistance</h3>
+        <div class="text-slate-600 space-y-4">
+            <p>Your Long-Term Care (LTC) insurance policy is a valuable asset designed to cover services exactly like ours. However, activating and managing the benefits can be a confusing and frustrating process. We are experts in this area and can handle everything for you, free of charge.</p>
+            <h4 class="font-semibold text-slate-800">Our Free Assistance Process:</h4>
+            <ul class="list-disc list-inside space-y-2">
+                <li><strong>1. Policy Verification & Review:</strong> We start by reviewing your policy to understand your daily benefits, elimination period, and lifetime maximums. We explain it all to you in simple terms.</li>
+                <li><strong>2. Claim Initiation:</strong> We contact your insurance provider and handle the initial claim submission, ensuring all required information is provided correctly from the start.</li>
+                <li><strong>3. Paperwork & Follow-up:</strong> We manage the ongoing submission of care notes and invoices required by the insurance company to ensure continuous, uninterrupted payment.</li>
+                <li><strong>4. Direct Billing:</strong> Once the claim is approved, we bill the insurance company directly. You don't have to worry about paying out-of-pocket and waiting for reimbursement. We remove the financial and administrative burden from your shoulders.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Sticky Call Button for Mobile -->
+    <a href="tel:+19082082206" class="sticky-call-button fixed bottom-5 right-5 bg-blue-600 text-white w-16 h-16 rounded-full shadow-lg items-center justify-center z-50 hover:bg-blue-700">
+        <i class="fa-solid fa-phone text-2xl"></i>
+    </a>
+
+    <script>
+        // JavaScript for Modal Functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const serviceCards = document.querySelectorAll('.service-card');
+            const overlay = document.getElementById('modal-overlay');
+            const closeButtons = document.querySelectorAll('.modal-close');
+            const body = document.body;
+
+            const openModal = (modalId) => {
+                const modal = document.getElementById(modalId);
+                if (modal) {
+                    overlay.classList.remove('hidden');
+                    modal.classList.remove('hidden');
+                    body.style.overflow = 'hidden'; // Prevent background scrolling
+                }
+            };
+
+            const closeModal = () => {
+                document.querySelectorAll('.modal').forEach(modal => {
+                    modal.classList.add('hidden');
+                });
+                overlay.classList.add('hidden');
+                body.style.overflow = 'auto'; // Restore background scrolling
+            };
+
+            serviceCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const modalId = card.getAttribute('data-modal-target');
+                    openModal(modalId);
+                });
+            });
+
+            closeButtons.forEach(button => {
+                button.addEventListener('click', closeModal);
+            });
+
+            overlay.addEventListener('click', closeModal);
+        });
+
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
